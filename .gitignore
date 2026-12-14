@@ -35,3 +35,6 @@ go.work.sum
 
 # Claude session notes
 .remember/
+
+# Build output
+bin/

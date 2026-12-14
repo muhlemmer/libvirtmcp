@@ -15,6 +15,8 @@ starting work, and link implementation issues to it as sub-issues.
   call goes through the elicitation gate and fails closed.
 - stdout is the stdio MCP stream. Logs and audit records go to stderr or a file, never stdout,
   and never through MCP logging (deprecated by SEP-2577).
+- Every `.go` file starts with `// SPDX-License-Identifier: AGPL-3.0-only` then a blank line
+  (goheader enforces it). Verify with `make check`.
 
 ## Gotchas (verified against the library sources)
 

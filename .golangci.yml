@@ -1,0 +1,13 @@
+version: "2"
+
+linters:
+  enable:
+    - goheader
+  settings:
+    goheader:
+      template: "SPDX-License-Identifier: AGPL-3.0-only"
+
+formatters:
+  enable:
+    - gofmt
+    - goimports
